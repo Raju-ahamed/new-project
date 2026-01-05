@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my project</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .active {
+            background: rgb(255, 59, 59);
+            color: rgb(253, 254, 255);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <!-- nav and header -->
+        <nav class="w-11/12 mx-auto flex justify-between p-5 border-y border-[#05020230]">
+            <div class=""><img src="/assests/Logo.png" alt=""></div>
+            <div class=""><label class="input">
+                    <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none"
+                            stroke="currentColor">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                        </g>
+                    </svg>
+                    <input id="input-div" type="search" required placeholder="Search" />
+                </label></div>
+            <div class="btn bg-[rgb(244,25,25)] text-[#fff]"><button>Sort by viewport</button></div>
+        </nav>
+    </header>
+    <!-- catagory api whith dinamic -->
+    <nav id="catagory-btn" class="flex justify-center py-5 gap-1 ">
+        <div onclick="videoApi()"><button class="btn btn-sm hover:bg-[rgb(244,25,25)] hover:text-white"
+                id="btn-all">All</button></div>
+    </nav>
+    <!-- loader -->
+            <div class="p-10 text-center hidden" id="loader">
+                <span class="loading loading-ring loading-xl"></span>
+            </div>
+    <!-- show video details -->
+    <section id="video-section" class="w-11/12 mx-auto grid grid-cols-4 gap-3">
+
+        <div  id="emtySection" class="col-span-full flex flex-col items-center py-10">
+            <img class="w-[250px]" src="assests/Icon.png" alt="">
+            <h2 class="text-3xl font-semibold text-center">Opps! No video available!</h2>
+        </div>
+    </section>
+    <!-- Open the modal using ID.showModal() method -->
+
+    <dialog id="myModal" class="modal ">
+        
+    </dialog>
+</body>
+<script src="/script/index.js"></script>
+
+</html>
